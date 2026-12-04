@@ -78,7 +78,7 @@ export default function RootLayout({
         <div className="flex min-h-screen flex-col bg-surface-muted text-foreground">
           <header className="bg-brand-gradient w-full border-b-[3px] border-brand-champagne/60 text-brand-ink">
             <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-              <div className="flex items-center gap-6">
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
                 <Link
                   href="/"
                   className="text-[11px] font-bold tracking-[0.28em] sm:text-xs text-brand-ink transition-colors hover:opacity-80"
@@ -86,7 +86,7 @@ export default function RootLayout({
                 >
                   TattooShopDirectories.com
                 </Link>
-                <nav className="flex items-center gap-4" aria-label="Main navigation">
+                <nav className="flex flex-wrap items-center gap-x-4 gap-y-2" aria-label="Main navigation">
                   <Link
                     href="/"
                     className="text-xs font-medium text-brand-ink/90 transition-colors hover:text-brand-ink"
@@ -110,6 +110,12 @@ export default function RootLayout({
                     className="text-xs font-medium text-brand-ink/90 transition-colors hover:text-brand-ink"
                   >
                     Contact
+                  </Link>
+                  <Link
+                    href="/claim"
+                    className="inline-flex items-center rounded-full border-2 border-current px-4 py-1.5 font-semibold transition hover:opacity-80 text-xs text-brand-ink/90 hover:text-brand-ink"
+                  >
+                    Add or Edit Your Listing
                   </Link>
                   <Link
                     href="/advertise"
